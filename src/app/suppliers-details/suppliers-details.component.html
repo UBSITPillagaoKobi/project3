@@ -1,0 +1,47 @@
+<div class="container">
+  <h2>Supplier Details</h2>
+
+  <form class="supplier-form">
+    
+    <div class="form-group">
+      <label>ID</label>
+      <input type="text" [(ngModel)]="supplier.id" name="id" readonly>
+    </div>
+
+    <div class="form-group">
+      <label>Supplier Name</label>
+      <input type="text" [(ngModel)]="supplier.supplierName" name="supplierName">
+    </div>
+
+    <div class="form-group">
+      <label>Location</label>
+      <input type="text" [(ngModel)]="supplier.location" name="location">
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" [(ngModel)]="supplier.email" name="email">
+    </div>
+
+    <div class="form-group">
+      <label>Contact Person</label>
+      <input type="text" [(ngModel)]="supplier.contactPerson" name="contactPerson">
+    </div>
+
+    <div class="form-group">
+      <label>Phone</label>
+      <input type="text" [(ngModel)]="supplier.phone" name="phone">
+    </div>
+
+    <div class="form-group full-width">
+      <label>Products Supplied</label>
+      <textarea [(ngModel)]="supplier.productsSupplied" name="productsSupplied"></textarea>
+    </div>
+
+    <div class="buttons">
+      <button type="button" (click)="saveChanges()">Save</button>
+      <button type="button" (click)="goBack()">Back</button>
+    </div>
+
+  </form>
+</div>
